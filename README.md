@@ -6,6 +6,8 @@ An agent skill for AI and automation consultants: turns discovery notes into an 
 npx skills add arm-pz/ai-consulting-proposal
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/ai-consulting-proposal
+
 Or copy this folder into your agent's skills directory (`~/.claude/skills/`, `.agents/skills/`, `.cursor/skills/`). It needs `python3` (standard library only) for the ROI checker.
 
 Check it loaded: the skill `ai-consulting-proposal` appears in your agent's skill list.
